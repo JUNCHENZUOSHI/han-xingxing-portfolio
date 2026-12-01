@@ -1,0 +1,175 @@
+/* One shared My Role layout and type scale for all six case pages. */
+.cd-page.cd-page .cd-role-section {
+  padding: 88px 0;
+  background: #080b0d;
+  font-family: var(--font-sans);
+}
+
+.cd-page.cd-page .cd-role-section .cd-section-header,
+.cd-page.cd-page .cd-role-section .cd-role-heading {
+  display: grid;
+  justify-items: center;
+  gap: 18px;
+  margin: 0 0 48px;
+  padding: 0;
+  text-align: center;
+}
+
+.cd-page.cd-page .cd-role-section .cd-section-header__title,
+.cd-page.cd-page .cd-role-section .cd-role-heading h2 {
+  max-width: 1100px;
+  margin: 0;
+  color: #f5f5f7;
+  font-size: 40px;
+  font-weight: 550;
+  line-height: 60px;
+  letter-spacing: -.03em;
+}
+
+.cd-page.cd-page .cd-role-section .cd-role-heading > span {
+  color: #f5f5f7 !important;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 27px;
+}
+
+.cd-page.cd-page .cd-role-section .cd-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px;
+  margin: 0 0 44px;
+  padding: 0;
+  border: 0 !important;
+  border-radius: 0;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.cd-page.cd-page .cd-role-section .cd-meta-grid__item {
+  min-width: 0;
+  padding: 0;
+  border: 0 !important;
+  text-align: center;
+}
+
+.cd-page.cd-page .cd-role-section .cd-meta-grid__label {
+  display: block;
+  margin: 0 0 8px;
+  color: #aab0b6 !important;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.cd-page.cd-page .cd-role-section .cd-meta-grid__value {
+  display: block;
+  color: #e8eee9 !important;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+  letter-spacing: normal;
+}
+
+.cd-page.cd-page .cd-role-section .cd-responsibilities {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 24px;
+  margin: 0;
+  overflow: visible !important;
+  border: 0 !important;
+  border-radius: 0;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.cd-page.cd-page .cd-role-section .cd-responsibility {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  grid-template-areas: 'task contribution' 'detail detail';
+  align-content: start;
+  align-items: start;
+  gap: 32px 16px;
+  min-width: 0;
+  min-height: 210px;
+  padding: 32px;
+  border: 0 !important;
+  border-radius: 24px;
+  background: #1d1d1f !important;
+}
+
+.cd-page.cd-page .cd-role-section .cd-responsibility__task {
+  grid-area: task;
+  min-width: 0;
+  color: #f5f5f7 !important;
+  font-size: 32px !important;
+  font-weight: 600 !important;
+  line-height: 40px !important;
+  letter-spacing: -0.18px;
+}
+
+.cd-page.cd-page .cd-role-section .cd-responsibility__contribution {
+  grid-area: contribution;
+  color: #34a853 !important;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0;
+  text-transform: none;
+  white-space: nowrap;
+}
+
+.cd-page.cd-page .cd-role-section .cd-responsibility__detail {
+  grid-area: detail;
+  color: #a1a1a6 !important;
+  font-size: 16px !important;
+  font-weight: 400;
+  line-height: 26px !important;
+  letter-spacing: 0;
+}
+
+@media (max-width: 899px) {
+  .cd-page.cd-page .cd-role-section .cd-section-header,
+  .cd-page.cd-page .cd-role-section .cd-role-heading { margin-bottom: 36px; }
+  .cd-page.cd-page .cd-role-section .cd-meta-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 18px;
+    margin-bottom: 32px;
+  }
+  .cd-page.cd-page .cd-role-section .cd-responsibilities { gap: 16px; }
+  .cd-page.cd-page .cd-role-section .cd-responsibility {
+    min-height: 190px;
+    padding: 24px;
+    gap: 24px 12px;
+    border-radius: 20px;
+  }
+}
+
+@media (max-width: 599px) {
+  .cd-page.cd-page .cd-role-section { padding: 60px 0; }
+  .cd-page.cd-page .cd-role-section .cd-section-header,
+  .cd-page.cd-page .cd-role-section .cd-role-heading { margin-bottom: 28px; }
+  .cd-page.cd-page .cd-role-section .cd-section-header__title,
+  .cd-page.cd-page .cd-role-section .cd-role-heading h2 {
+    font-size: 32px;
+    line-height: 42px;
+  }
+  .cd-page.cd-page .cd-role-section .cd-meta-grid {
+    gap: 20px 12px;
+    margin-bottom: 28px;
+  }
+  .cd-page.cd-page .cd-role-section .cd-responsibilities {
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: auto;
+    gap: 12px;
+  }
+  .cd-page.cd-page .cd-role-section .cd-responsibility {
+    min-height: 160px;
+    padding: 22px;
+    gap: 18px 10px;
+    border-radius: 18px;
+  }
+}
