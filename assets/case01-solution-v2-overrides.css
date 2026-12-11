@@ -1,13 +1,23 @@
-/* Scoped Case 01 V2 solution-layer overrides; content stays flat, controls may use glass. */
-.cd-page--sidekick .skv-solution{max-width:1280px!important;margin:0 auto!important;background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}
-.cd-page--sidekick .skv-solution__intro{text-align:center;margin:0 auto 32px;max-width:980px}
-.cd-page--sidekick .skv-solution__tabs{display:flex;justify-content:center;gap:28px;margin:0 auto 24px;border-bottom:1px solid rgba(245,245,247,.14);background:transparent!important}
-.cd-page--sidekick .skv-solution__tabs button{min-height:42px;padding:0 4px;border:0!important;border-radius:0!important;background:transparent!important;color:#a1a1a6;box-shadow:none!important}
-.cd-page--sidekick .skv-solution__tabs button[aria-selected=true]{color:#f5f5f7;border-bottom:2px solid #a8d4b0;font-weight:600}
-.cd-page--sidekick .skv-solution__theme-ui,.cd-page--sidekick .skv-solution__plan-ui,.cd-page--sidekick .skv-solution__control-workspace{gap:20px}
-.cd-page--sidekick .skv-solution__theme-ui{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}
-.cd-page--sidekick .skv-solution__plan-ui{grid-template-columns:minmax(0,1fr) minmax(0,1.55fr)}
-.cd-page--sidekick .skv-solution__control-workspace{grid-template-columns:minmax(0,.75fr) minmax(0,1.75fr)}
-.cd-page--sidekick .skv-solution__theme-ui>*,.cd-page--sidekick .skv-solution__plan-ui>*,.cd-page--sidekick .skv-solution__control-workspace>*{background:#1d1d1f!important;background-image:none!important;border:1px solid rgba(245,245,247,.14)!important;border-radius:20px!important;box-shadow:none!important;backdrop-filter:none!important}
-.cd-page--sidekick .skv-solution__review{border-radius:20px!important;background:rgba(29,29,31,.72)!important;border:1px solid rgba(245,245,247,.18)!important;backdrop-filter:blur(24px)!important}
+.cd-page--sidekick .skv-solution{max-width:1280px!important;margin:0 auto!important;padding:0!important;background:#000!important;border:0!important;box-shadow:none!important}
+.cd-page--sidekick .skv-solution__intro{margin:0 auto 80px!important;text-align:center;max-width:980px;background:#000!important}
+.cd-page--sidekick .skv-solution__intro .skv__eyebrow{display:block;margin-bottom:24px}
+.cd-page--sidekick .skv-solution__intro h2{margin:0 0 24px!important;color:#f5f5f7;font-size:clamp(34px,4.5vw,64px);line-height:1.08}
+.cd-page--sidekick .skv-solution__intro p{margin:0!important;color:#a1a1a6;line-height:1.6}
+.cd-page--sidekick .skv-solution__tabs{display:grid!important;grid-template-columns:repeat(3,1fr);height:48px;margin:0 0 40px!important;border-bottom:1px solid rgba(245,245,247,.14)!important;background:#000!important}
+.cd-page--sidekick .skv-solution__tabs button{height:48px!important;padding:0!important;border:0!important;border-bottom:2px solid transparent!important;border-radius:0!important;background:transparent!important;color:#a1a1a6;box-shadow:none!important}
+.cd-page--sidekick .skv-solution__tabs button[aria-selected=true]{color:#f5f5f7;border-bottom-color:#f5f5f7!important;font-weight:600}
+.cd-page--sidekick .skv-solution__tabs button:focus-visible{outline:2px solid #a8d4b0;outline-offset:-3px}
+.cd-page--sidekick .skv-solution__active-title{margin:0 0 16px!important;text-align:center;color:#f5f5f7;font-size:28px}
+.cd-page--sidekick .skv-solution__active-subtitle{margin:0 0 80px!important;text-align:center;color:#a1a1a6}
+.cd-page--sidekick .skv-solution__theme-ui,.cd-page--sidekick .skv-solution__plan-ui,.cd-page--sidekick .skv-solution__control-workspace{gap:24px!important}
+.cd-page--sidekick .skv-solution__theme-ui{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)!important}
+.cd-page--sidekick .skv-solution__plan-ui{grid-template-columns:minmax(0,1fr) minmax(0,1.55fr)!important}
+.cd-page--sidekick .skv-solution__control-workspace{grid-template-columns:minmax(0,.75fr) minmax(0,1.75fr)!important}
+.cd-page--sidekick .skv-solution__theme-ui>*,.cd-page--sidekick .skv-solution__plan-ui>*,.cd-page--sidekick .skv-solution__control-workspace>*{background:#1d1d1f!important;background-image:none!important;border:0!important;border-radius:24px!important;box-shadow:none!important;backdrop-filter:none!important;padding:30px!important}
+.cd-page--sidekick .skv-solution__risk{gap:12px!important}.cd-page--sidekick .skv-solution__risk>button{background:#1d1d1f!important;background-image:none!important;border:0!important;border-radius:12px!important;box-shadow:none!important}
+.cd-page--sidekick .skv-solution__theme-option,.cd-page--sidekick .skv-plan__list>li,.cd-page--sidekick .skv-solution__changes>div{background:#262628!important;background-image:none!important;border:1px solid rgba(245,245,247,.12)!important;border-radius:12px!important;padding:16px!important}
+.cd-page--sidekick .skv-solution__theme-option+.skv-solution__theme-option,.cd-page--sidekick .skv-plan__list>li+li{margin-top:12px!important}
+.cd-page--sidekick .skv-solution__review{margin-top:20px!important;border-radius:20px!important;background:rgba(29,29,31,.72)!important;border:1px solid rgba(245,245,247,.18)!important;backdrop-filter:blur(24px)!important}
 .cd-page--sidekick .skv-solution__preview-stage,.cd-page--sidekick .skv-solution__decision,.cd-page--sidekick .skv-plan__builder,.cd-page--sidekick .skv-solution__plan-preview,.cd-page--sidekick .skv-solution__changes,.cd-page--sidekick .skv-solution__visual-compare,.cd-page--sidekick .skv-solution__live-preview{background:#1d1d1f!important;background-image:none!important;box-shadow:none!important;backdrop-filter:none!important}
+.cd-page--sidekick .skv-solution__note{display:none!important}
+@media(max-width:900px){.cd-page--sidekick .skv-solution__theme-ui,.cd-page--sidekick .skv-solution__plan-ui,.cd-page--sidekick .skv-solution__control-workspace{grid-template-columns:1fr!important}}
