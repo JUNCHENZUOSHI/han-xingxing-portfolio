@@ -1,0 +1,13 @@
+/* Scoped Case 01 V2 solution-layer overrides; content stays flat, controls may use glass. */
+.cd-page--sidekick .skv-solution{max-width:1280px!important;margin:0 auto!important;background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}
+.cd-page--sidekick .skv-solution__intro{text-align:center;margin:0 auto 32px;max-width:980px}
+.cd-page--sidekick .skv-solution__tabs{display:flex;justify-content:center;gap:28px;margin:0 auto 24px;border-bottom:1px solid rgba(245,245,247,.14);background:transparent!important}
+.cd-page--sidekick .skv-solution__tabs button{min-height:42px;padding:0 4px;border:0!important;border-radius:0!important;background:transparent!important;color:#a1a1a6;box-shadow:none!important}
+.cd-page--sidekick .skv-solution__tabs button[aria-selected=true]{color:#f5f5f7;border-bottom:2px solid #a8d4b0;font-weight:600}
+.cd-page--sidekick .skv-solution__theme-ui,.cd-page--sidekick .skv-solution__plan-ui,.cd-page--sidekick .skv-solution__control-workspace{gap:20px}
+.cd-page--sidekick .skv-solution__theme-ui{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}
+.cd-page--sidekick .skv-solution__plan-ui{grid-template-columns:minmax(0,1fr) minmax(0,1.55fr)}
+.cd-page--sidekick .skv-solution__control-workspace{grid-template-columns:minmax(0,.75fr) minmax(0,1.75fr)}
+.cd-page--sidekick .skv-solution__theme-ui>*,.cd-page--sidekick .skv-solution__plan-ui>*,.cd-page--sidekick .skv-solution__control-workspace>*{background:#1d1d1f!important;background-image:none!important;border:1px solid rgba(245,245,247,.14)!important;border-radius:20px!important;box-shadow:none!important;backdrop-filter:none!important}
+.cd-page--sidekick .skv-solution__review{border-radius:20px!important;background:rgba(29,29,31,.72)!important;border:1px solid rgba(245,245,247,.18)!important;backdrop-filter:blur(24px)!important}
+.cd-page--sidekick .skv-solution__preview-stage,.cd-page--sidekick .skv-solution__decision,.cd-page--sidekick .skv-plan__builder,.cd-page--sidekick .skv-solution__plan-preview,.cd-page--sidekick .skv-solution__changes,.cd-page--sidekick .skv-solution__visual-compare,.cd-page--sidekick .skv-solution__live-preview{background:#1d1d1f!important;background-image:none!important;box-shadow:none!important;backdrop-filter:none!important}
