@@ -2,9 +2,9 @@
 
 - 工作目录：`/Users/brantleyhan/.codex/worktrees/case01-gh-pages-5ee8800`
 - 发布分支：`gh-pages`
-- 发布提交：`4493fab44a944f93b1bf8335bb3f61ce24354151`
+- 发布提交：`8de8c91da22eed0ebd324409c3ef8c5f517769ce`
 - 发布前回滚节点：`case01-v2-prepublish-20261213` → `5ee88001accbb63b4125f18d3829eacbfac41e55`
-- 本次修改：仅更新 Case 01 V2 的部署 JS 与 CSS；其他案例、首页、关于页及公共资源未改动。
+- 本次修改：仅更新 Case 01 V2 的部署 JS、CSS，并新增本交接记录；其他案例、首页、关于页及公共资源未改动。
 - 正式地址：`https://junchenzuoshi.github.io/han-xingxing-portfolio/case/sidekick-v2/`
 
 ## 后续维护
