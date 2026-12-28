@@ -286,3 +286,41 @@
 #root .cd-page--sidekick-v2 .skv .skv-theme-page :is(h3,p,small,span){font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif!important;}
 
 #root#root .cd-page--sidekick-v2 .skv .skv-theme-page :is(h2,h3,p,small,span){font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif!important;}
+
+#root .cd-page--sidekick-v2 :is(.endImpact,.endReview){
+ & .case-editorial-opening{margin-bottom:0!important}
+ & .case-editorial-opening__headline{font-size:clamp(30px,4vw,48px)!important;text-wrap:balance;margin-bottom:0!important}
+ & .endIntro{margin:24px auto 80px;text-align:center;color:#a1a1a6;font-size:18px;line-height:1.7;max-width:960px;text-wrap:balance}
+ & .endCard{background:#1d1d1f;padding:40px;border-radius:24px}
+ & .endGrid{display:grid;grid-template-columns:repeat(3,1fr)}
+ & .endMetric{padding-inline:32px;min-width:0}
+ & .endMetric+.endMetric{border-left:1px solid #ffffff1a}
+ & .endNumber{display:block;font-size:64px;font-weight:600;line-height:1.2;font-variant-numeric:tabular-nums;color:#4c9b50;white-space:nowrap}
+ & .endLabel{font-size:20px;font-weight:500;margin:8px 0 32px}
+ & .endPair{font-size:16px;color:#dddde0;margin-top:20px;font-variant-numeric:tabular-nums}
+ & .endBar{height:6px;border-radius:6px;margin-top:10px;background:#858589}
+ & .endPair+.endPair .endBar{background:#4c9b50}
+ & .endEstimate,& .endNote{display:block;color:#a1a1a6;font-size:14px;margin:12px 0 0}
+ & .endNote{text-align:center;margin-top:32px}
+ & .endRows{max-width:1080px;margin:80px auto 0}
+ & .endRow{display:grid;grid-template-columns:36fr 64fr;gap:40px;padding:40px 0}
+ & .endRow+.endRow{border-top:1px solid #ffffff1a}
+ & .endPoint{display:flex;gap:16px;font-size:25px;line-height:1.4;font-weight:500;text-wrap:balance;margin:0}
+ & .endPhrase{display:block;text-wrap:wrap}
+ & .endIndex{color:#4c9b50;font-variant-numeric:tabular-nums}
+ & .endBody{font-size:18px;line-height:1.7;color:#bcbcc1;margin:0;text-wrap:pretty}
+ & .cd-nav{margin-top:40px}
+ @media(max-width:1050px){& .endMetric{padding-inline:12px}& .endNumber{font-size:44px}& .endCard{padding:24px}}
+ @media(max-width:800px){& .endGrid,& .endRow{grid-template-columns:1fr;gap:16px}& .endMetric+.endMetric{border:0;border-top:1px solid #ffffff1a;padding-top:20px}}
+}
+#root .cd-page--sidekick-v2 .endReview{padding-bottom:48px}
+/* Green alignment for the approved Case 01 metrics tone */
+#root#root#root .cd-page--sidekick-v2{--case-accent:#4c9b50!important}
+#root#root#root .cd-page--sidekick-v2 .skv-solution__tabs button[aria-selected=true]::after,
+#root#root#root .cd-page--sidekick-v2 .skv-solution__ready i,
+#root#root#root .cd-page--sidekick-v2 .skv-solution__goal-row .skv-solution__ready i{background:#4c9b50!important;box-shadow:none!important}
+#root#root#root .cd-page--sidekick-v2 .skv-solution__theme-ui>aside>button.skv-solution__selected,
+#root .cd-page--sidekick-v2 .skv-plan__list>li.is-selected,
+#root .cd-page--sidekick-v2 .skv-plan__store-section.is-selected{outline-color:#4c9b50!important}
+#root#root#root .cd-page--sidekick-v2 :is(.skv-solution__theme-actions,.skv-plan__actions,.skv-solution__control)>button.is-primary,
+#root .cd-page--sidekick-v2 .skv-solution__control>footer>button.is-primary{background:#4c9b50!important;border-color:#4c9b50!important;color:#fff!important}
