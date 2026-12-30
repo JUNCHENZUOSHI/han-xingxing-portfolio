@@ -797,6 +797,6 @@ function CaseEnding({lang,nav}){
  el("div","endCard",[e.jsx("div",{className:"endGrid",role:"group","aria-label":tr("各栏以本栏优化前为100%，不跨栏比较绝对值","各欄以本欄優化前為100%，不跨欄比較絕對值","Each column uses its own baseline of 100%. Compare within columns only."),children:labels.map(metric)}),el("p","endNote",tr("商业数据已脱敏，以区间和比例呈现。","商業資料已去識別化，以區間和比例呈現。","Business data is anonymized and shown as ranges and percentages."))])])),
  el("section","cd-section endReview",el("div","container",[
  heading(6,tr("项目复盘","專案復盤","Reflection"),Qe("sidekick",6,lang)),
- el("div","endRows",rows.map(([title,body],i)=>el("article","endRow",[el("h4","endPoint",[el("span","endIndex","0"+(i+1)),!en&&i===2?el("span","endThought",[title.slice(0,5),el("span","endPhrase",title.slice(5))]):title]),el("p","endBody",body)],i))),nav]))
+ el("div","endRows",rows.map(([title,body],i)=>el("article","endRow",[el("span","endIndex","0"+(i+1)),el("h4","endTitle",title),el("p","endBody",body)],i))),nav]))
  ]});
 }
